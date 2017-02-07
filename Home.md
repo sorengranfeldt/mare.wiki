@@ -1,0 +1,19 @@
+! Project Description
+FIM2010 R2 MA Rules Extension Framework (hereafter FIM.MARE) is a framework for use with Management Agents in Forefront Identity Manager 2010 R2 (FIM2010 R2). 
+
+It enables FIM administrators to, declaratively, create advanced [flow rules|Configuration] with a vast number of [transform functions|transforms] and even [conditions|Conditions] for FIM2010 R2. This framework can be used as a replacement for Synchronization Rules (SR's) or as a supplement to these by using the FIM Synchronization Service to [setup|Configuring Management Agent] the advanced rules.
+
+FIM.MARE reads declared flow rules from an XML [configuration file|Configuration] , which contains information about the management agent rules available.
+
+Read more about -
+* [Installing FIM.MARE|Installing]
+* The [configuration|Configuration] file
+* Defining [flow rules|Rules]
+* [Samples rules|Sample rules]
+* [Configuring MA's|Configuring Management Agent] to use FIM.MARE
+* [Troubleshooting]
+You can find some [samples rules|Sample rules] to maybe give you a better idea of the flexibility of the framework.
+
+_Enjoy,_
+_Søren Granfeldt ([url:http://blog.goverco.com])_
+
