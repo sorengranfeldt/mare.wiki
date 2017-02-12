@@ -1,0 +1,1 @@
+Get the latest release here (https://github.com/sorengranfeldt/mare/releases)
