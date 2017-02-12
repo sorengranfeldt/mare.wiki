@@ -6,7 +6,7 @@ It enables FIM administrators to, declaratively, create advanced [flow rules|Con
 FIM.MARE reads declared flow rules from an XML [configuration file|Configuration] , which contains information about the management agent rules available.
 
 Read more about -
-* [Installing FIM.MARE|Installing]
+* [Installing FIM.MARE|[Installing]
 * The [configuration|Configuration] file
 * Defining [flow rules|Rules]
 * [Samples rules|Sample rules]
