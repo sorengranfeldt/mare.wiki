@@ -3,6 +3,9 @@ To install the FIM.MARE framework, all you have to do is copy the FIM.MARE.dll a
 
 [[https://github.com/sorengranfeldt/mare/wiki/pics/extensions-dir.jpg|alt=InstallingMARE]]
 ![AlternateText](https://github.com/sorengranfeldt/mare/wiki/pics/extensions-dir.jpg)
+![](https://github.com/lithnet/resourcemanagement-client/wiki/images/logo-ex-small.png)
+![](https://github.com/sorengranfeldt/mare/wiki/pics/extensions-dir.jpg)
+
 
 The extensions directory is typically located in C:\Program Files\Microsoft Forefront Identity Manager\2010\Synchronization Service\Extensions
 
