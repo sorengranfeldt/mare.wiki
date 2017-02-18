@@ -20,11 +20,12 @@ A typical attribute source value is specified like this -
     <Transform xsi:type="ToUpper"/>
   </Transforms>
 </Source>
+```
 
 and a typical constant source value looks like this -
 
 ```xml
-<Source xsi:type="Constant" Value=" <text or number "/>
+<Source xsi:type="Constant" Value=" <text or number> "/>
 ```
 
 Please note that transforms cannot be applied to constants, only to attribute values.
