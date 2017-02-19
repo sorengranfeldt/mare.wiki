@@ -16,5 +16,3 @@ This transform has two or three parameters.
 * _ExtractValueFromAttribute_ - this is the attribute name to extract a value from. If you specify '[DN]', the DN of the CS object of the specified MA (MAName) will be returned.
 * _MAName_ - (optional) the name of the MA to return the DN from if '[DN]' is specified in 'ExtractValueFromAttribute'. If the 'ExtractValueFromAttribute' is not set to '[DN]', then this value is not used.
 If no metaverse object is found, the input value is returned.
-
-See more under [sample rules|Sample Rules].
