@@ -1,3 +1,13 @@
+# Installing FIM.MARE
+To install the FIM.MARE framework, all you have to do is copy the FIM.MARE.dll and the FIM.MARE.config.xml to the Extensions directory on your FIM/MIM Synchronization Service server.
+
+![](images/extensions-dir.png)
+
+The extensions directory is typically located in C:\Program Files\Microsoft Forefront Identity Manager\2010\Synchronization Service\Extensions
+
+You can have multiple or different versions of the framework running at the same time. For information on how to do this, please see [Configuration](configuring-management-agent).
+
+# Configuring
 On each Management that you wish to use to FIM.MARE.dll, you need to add the FIM.MARE.dll (or your copy) as the 'Rules extension name' of that MA.
 
 This is done like this -
@@ -14,11 +24,8 @@ The name that you specify for your [flow rule](element-FlowRule) is the same nam
 
 Also, remember to mark all relevant attributes (from CS and MV) as dependencies. This includes, not only the attributes that you use for your flows but also any attributes that you use for [conditions](Conditions) as these need to be available to the framework for evaluation.
 
-# Configuration
-The [configuration] for FIM.MARE is stored in the FIM.MARE.config.xml file which much be [placed in|installing] the Extensions directory along with the FIM.MARE.dll.
-
 ## Different configuration files
-You can have separate configuration files per MA if you so wish. By copying FIM.MARE.dll to another DLL filename in the [extensions directory](installing), you will make FIM.MARE load a configuration file with the same name as the DLL followed by '.config.xml', i.e. copy FIM.MARE.dll to FIM.MARE.ma-name.dll and create a configuration file with the filename 'FIM.MARE.ma-name.config.xml'. This way you can also have different versions of FIM.MARE running.
+The configuration for FIM.MARE is stored in the FIM.MARE.config.xml file which much be [placed in|installing] the Extensions directory along with the FIM.MARE.dll. You can have separate configuration files per MA if you so wish. By copying FIM.MARE.dll to another DLL filename in the [extensions directory](installing), you will make FIM.MARE load a configuration file with the same name as the DLL followed by '.config.xml', i.e. copy FIM.MARE.dll to FIM.MARE.ma-name.dll and create a configuration file with the filename 'FIM.MARE.ma-name.config.xml'. This way you can also have different versions of FIM.MARE running.
 
 !! Structure of configuration file
 The overall configuration is written in XML and consist of of these elements -
