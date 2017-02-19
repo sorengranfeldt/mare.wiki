@@ -1,4 +1,3 @@
-# <FlowRule> element
 A flow rule (hereafter called a rule) is a description of how, and maybe under what conditions, information should flow from a [source|Source] to a [target|Target] attribute - and even perhaps how the source value(s) should [transform|Transforms] in the process.
 
 During transition from source to target, source values are converted to strings to be able to apply any [transforms|Transforms]. It is the responsibility of the [transform|Transforms] rules to make sure that the value handed to the target value corresponds to the datatype (or can be converted to the target datatype).
