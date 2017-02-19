@@ -11,3 +11,6 @@ You can add the listener below to the _miiserver.exe.config.xml_ in the _Bin_ su
   </listeners>
 </source>
 ```
+
+## Using DbgView
+When configuring and creating/testing, you can use a tool such as DbgView (http://technet.microsoft.com/en-us/sysinternals/bb896647) to catch logging information from MARE.
