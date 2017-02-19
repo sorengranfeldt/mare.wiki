@@ -25,6 +25,6 @@ You can have multiple or different versions of the framework running at the same
 
 
 ## Different configuration files
-The configuration for FIM.MARE is stored in the FIM.MARE.config.xml file which must be placed in the Extensions directory along with the FIM.MARE.dll. You can have separate configuration files per MA if you so wish. By copying FIM.MARE.dll to another DLL filename in the extensions directory, you will make FIM.MARE load a configuration file with the same name as the DLL followed by '.config.xml', i.e. copy FIM.MARE.dll to FIM.MARE.ma-name.dll and create a configuration file with the filename 'FIM.MARE.ma-name.config.xml'. This way you can also have different versions of FIM.MARE running.
+The configuration for FIM.MARE is stored in the FIM.MARE.config.xml file which must be placed in the Extensions directory along with the FIM.MARE.dll. You can have separate configuration files per MA if you so wish. By copying FIM.MARE.dll to another DLL filename in the extensions directory, you will make FIM.MARE load a configuration file with the same name as the DLL followed by '.config.xml', i.e. copy FIM.MARE.dll to '_FIM.MARE.ma-name.dll'_ and create a configuration file with the filename '_FIM.MARE.ma-name.config.xml_'. This way you can also have different versions of FIM.MARE running.
 
 
