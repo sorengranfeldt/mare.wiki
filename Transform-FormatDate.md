@@ -12,6 +12,4 @@ This transform has three parameters.
 * _FromFormat_ - The date format used to parse the source date. This is only needed when source is a date, not when source is a file time.
 * _ToFormat_ - The date format to output.
 
-See more under [sample rules|Sample Rules].
-
 
