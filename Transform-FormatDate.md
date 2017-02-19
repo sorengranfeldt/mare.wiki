@@ -1,4 +1,3 @@
-# FormatDate
 This transform format dates from a specific format to another format. It will also support converting values of filetime to regular dates, i.e. converting lastLogonTimeStamp to a normal date format.
 
 ```xml
