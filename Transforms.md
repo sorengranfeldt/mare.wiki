@@ -35,6 +35,7 @@ The following transforms are supported -
 * [ReplaceAfter](Transform-ReplaceAfter)
 * [ReplaceBefore](Transform-ReplaceBefore)
 * [RightString](Transform-RightString)
+* [StringCase](Transform-StringCase)
 * [Substring](Transform-Substring)
 * [ToLower](Transform-ToLower)
 * [ToUpper](Transform-ToUpper)
