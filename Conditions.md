@@ -1,7 +1,6 @@
-# <Conditions> element
 By applying conditions to a flow rule, you can limit the scope of the flow rule to only be applied to certain objects. This way you can have more flow rules with the same name and have different flows for the same objects on the same Management Agent. An example of this could be to flow a special text to the 'description' attribute of only disabled users and another text to that same attribute for enabled users.
 
-Conditions for a [flow rule|FlowRule] can have subconditions with a different operator, allowing you to build very complex conditions for a rule. A sample condition for a rule could look like this -
+Conditions for a [flow rule](Flow rule) can have subconditions with a different operator, allowing you to build very complex conditions for a rule. A sample condition for a rule could look like this -
 
 ```xml
 <FlowRule Name="AccountName" Direction="Export" xsi:type="FlowRule">
@@ -19,9 +18,9 @@ Conditions for a [flow rule|FlowRule] can have subconditions with a different op
 </FlowRule>
 ```
 
-*IMPORTANT* - Please note that you can only use attribute value for conditions from attributes that you have specified as dependencies on the MA using the FIM Synchronization Service Manager.
+**IMPORTANT** - Please note that you can only use attribute values for conditions from attributes that you have specified as dependencies on the MA using the FIM Synchronization Service Manager.
 
-The Condition element and the subcondition element must have an 'Operator' type which can be either '_Or_' or '_And_' - and that operator applies to all conditions within that condition. This way you can have an overall 'Or' condition consisting of one or more sub conditions. So the condition element should look similar to below -
+The Condition element and the subcondition element must have an 'Operator' type which can be either '_Or_' or '_And_' - and that operator applies to all conditions within that condition. This way you can have an overall '_Or_' condition consisting of one or more sub conditions. So the condition element should look similar to below -
 
 ```xml
 <Conditions Operator="Or">
@@ -34,11 +33,9 @@ The Condition element and the subcondition element must have an 'Operator' type 
 
 You can have the following condition types specified by the 'xsi:type' attribute -
 
-* [ObjectClassMatch]
-* [SourceValueMatch]
-* [SourceValueNotMatch]
-* [Subcondition]
+* [ObjectClassMatch](Condition-ObjectClassMatch)
+* [SourceValueMatch](Confition-SourceValueMatch)
+* [SourceValueNotMatch](Condition-SourceValueNotMatch)
+* [Subcondition](Condition-Subcondition)
 
-If no [flow rule|FlowRule] with valid conditions can be found, a [url:DeclineMappingException|https://msdn.microsoft.com/en-us/library/windows/desktop/ms695475%28v=vs.85%29.aspx] is thrown. This exception is thrown to allow attributes from a management agent with a lower precedence to flow to the metaverse - or for another flow rule to be applied.
-
-
+If no [flow rule](Flow rule) with valid conditions can be found, a [DeclineMappingException](https://msdn.microsoft.com/en-us/library/windows/desktop/ms695475%28v=vs.85%29.aspx) is thrown. This exception is thrown to allow attributes from a management agent with a lower precedence to flow to the metaverse - or for another flow rule to be applied.
