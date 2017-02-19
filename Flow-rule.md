@@ -1,13 +1,13 @@
-A flow rule (hereafter called a rule) is a description of how, and maybe under what conditions, information should flow from a [source|Source] to a [target|Target] attribute - and even perhaps how the source value(s) should [transform|Transforms] in the process.
+A flow rule (hereafter called a rule) is a description of how, and maybe under what conditions, information should flow from a source to a target attribute - and even perhaps how the source value(s) should [transform](Transforms) in the process. Depending on the flow direction, the source and target can be either a connector space attribute or a metaverse attribute.
 
-During transition from source to target, source values are converted to strings to be able to apply any [transforms|Transforms]. It is the responsibility of the [transform|Transforms] rules to make sure that the value handed to the target value corresponds to the datatype (or can be converted to the target datatype).
+During transition from source to target, source values are converted to strings to be able to apply any [transforms](Transforms). It is the responsibility of the [transform](Transforms) rules to make sure that the value handed to the target value corresponds to the datatype (or can be converted to the target datatype).
 
 You can have several rules with the same name and use [conditions|Conditions] to determine which rule is applied to specific objects.
 
 Each rule consists of the following elements -
 
 * [Conditions](Conditions) _(optional)_
-* _SourceExpression_ (contains one or more sourcesource)
+* _SourceExpression_ (contains one or more source)
 * _Target_
 
 A typical rule looks like this
@@ -31,13 +31,11 @@ A typical rule looks like this
 </FlowRule>
 ```
 
-Each rule must have these attributes -
+Each rule is linked to a Management Agent and you can have many rules under each MA. Each rule must have these attributes -
 
-* _Name_ (required; used as the name of the flow rule specified in the Synchronization Manager)
-* _Direction_ (required; must be either '_Import_' or '__Export__')
-* _xsi:type_ (required; see below)
-
-Each rule is linked to a Management Agent and you can have many rules under each MA.
+* _Name_ (required: used as the name of the flow rule specified in the Synchronization Service Manager)
+* _Direction_ (required: must be either '_Import_' or '_Export_')
+* _xsi:type_ (required: see below)
 
 Rule type is specified using the 'xsi:type' attribute and can be one of the following -
 * FlowRule (_this_)
@@ -64,14 +62,11 @@ The SourceExpression element holds a list of one or more source elements. This e
 A source describes a source value to use for flowing information to a target attribute. A source value can be one of the following -
 
 * Values from one or more CS or MV attributes (depending of flow direction)
-* A constant value
-A source value can be [transformed|Transforms] before being handed to the [target attribute|Target] for further processing. For more information on transforming a value have a look at the possible [transforms|Transforms] that can be used.
+* A constant value - a source value can be [transformed](Transforms) before being handed to the target attribute for further processing. For more information on transforming a value have a look at the possible transforms that can be used.
 
 On each source element, you must specify type using the attribute 'xsi:type' attribute. Possible values are -
 
-* Attribute
-** For CSEntry/imports  rules: The name of the source attribute can be either the name of the actual attribute or one of the following special value, {"[DN]"}, {"[RDN]"}, {"[ObjectType]"} or {"[ConnectionChangeTime]"}
-** For MVEntry/exports  rules: The name of the source attribute can be either the name of the actual attribute or one of the following special value, {"[DN]"}, {"[ObjectType]"}
+* Attribute - for CSEntry/imports  rules: The name of the source attribute can be either the name of the actual attribute or one of the following special values, [DN], [RDN], [ObjectType] or [ConnectionChangeTime]. For MVEntry/exports  rules: The name of the source attribute can be either the name of the actual attribute or one of the following special values, [DN], [ObjectType]
 * Constant
 
 A typical attribute source value is specified like this -
@@ -109,4 +104,4 @@ A typical target attribute is specified like this -
 <Target Name="description" ActionOnNullSource="Delete" DefaultValue="Default description" />
 ```
 
-You can have a look at some [samples rules|Sample rules] to maybe give you a better idea of the flexibility of the flow rules.
+You can have a look at some [samples rules](sample-rules) to maybe give you a better idea of the flexibility of the flow rules.
