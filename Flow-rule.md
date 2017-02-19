@@ -40,7 +40,7 @@ Each rule must have these attributes -
 Each rule is linked to a Management Agent and you can have many rules under each MA.
 
 Rule type is specified using the 'xsi:type' attribute and can be one of the following -
-* FlowRule
+* FlowRule (_this_)
 * [FlowRuleCode](FlowRuleCode)
 
 Each rule has one or more '_Source_' attributes and a '_Target_' attribute. Values flow from the source attributes to the target attribute and can be [transformed](Transforms)] after being read and before being written.
