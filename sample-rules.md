@@ -1,7 +1,7 @@
 # Sample flow rules
 The samples below shows different ways of using the [flow rules|FlowRule] to construct advanced flow of data between connector space and metaverse objects.
 
-!! Import whenCreated from Active Directory
+## Import whenCreated from Active Directory
 This rule can be used with the AD MA to import the create date (whenCreated) from  Active Directory and convert that specific date to a FIM/MIM usable format
 
 ```xml
@@ -17,7 +17,7 @@ This rule can be used with the AD MA to import the create date (whenCreated) fro
 </FlowRule>
 ```
 
-!! Check whether the user has logged on in the last 90 days
+## Check whether the user has logged on in the last 90 days
 This rule can check whether the lastLogonTimeStamp is within the last 90 days.
 
 ```xml
@@ -35,7 +35,7 @@ This rule can check whether the lastLogonTimeStamp is within the last 90 days.
 </FlowRule>
 ```
 
-!! Import LastLogonTimeStamp as date
+## Import LastLogonTimeStamp as date
 This rule can be used with the AD MA to import the lastLogonTimeStamp attribute in Active Directory and convert this to a readable datetime format.
 
 ```xml
@@ -51,7 +51,7 @@ This rule can be used with the AD MA to import the lastLogonTimeStamp attribute 
 </FlowRule>
 ```
 
-!! Get accountExpires from AD and convert to FIM date
+## Get accountExpires from AD and convert to FIM date
 This rule converts the filetime from Active Directory's attribute accountExpires to a date that can be used in the FIM Service
 
 ```xml
@@ -71,7 +71,7 @@ This rule converts the filetime from Active Directory's attribute accountExpires
 </FlowRule>
 ```
 
-!! Change DN to NetBIOS domain name
+## Change DN to NetBIOS domain name
 This rule replaces text in DN to extract domain name
 ```xml
 <FlowRule Name="Domain" Direction="Import" xsi:type="FlowRule">
@@ -89,7 +89,7 @@ This rule replaces text in DN to extract domain name
 </FlowRule>
 ```
 
-!! Lookup managers E-mail and flow to description
+## Lookup managers E-mail and flow to description
 This rule looks up the managers metaverse object from the value in 'managerAsString' and extracts the mail from the found metaverse object (the manager) and flow that value to the description attribute on the CS object. If no metaverse object is found, the description attribute is cleared.
 
 ```xml
@@ -120,7 +120,7 @@ The same transform '[LookupMVValue]' as above is used in the example below to lo
 </FlowRule>
 ```
 
-!! Get the time a CS object connected to the metaverse
+## Get the time a CS object connected to the metaverse
 This flow rule extracts the time of connection between the CS object and the metaverse object. Can be useful for taking different action on specific objects. The time is normally stored on the format '2015-11-18T14:59:56.000' needed for the FIM Service. You can do transforms to get another format.
 
 ```xml
@@ -132,7 +132,7 @@ This flow rule extracts the time of connection between the CS object and the met
 </FlowRule>
 ```
 
-!! Check if user is active
+## Check if user is active
 This rule flow the value 'Active' or 'Inactive' to the metaverse attribute 'isActiveText' depending on whether the user is enabled or disabled in Active Directory - by examining bit 1 in the attribute 'userAccountControl'.
 
 ```xml
@@ -149,7 +149,7 @@ This rule flow the value 'Active' or 'Inactive' to the metaverse attribute 'isAc
   </Target>
 ```
 
-!! Import SID as string
+## Import SID as string
 This rule imports an Active Directory objects SID and converts it to a string
 
 ```xml
@@ -165,7 +165,7 @@ This rule imports an Active Directory objects SID and converts it to a string
 </FlowRule>
 ```
 
-!! Import objectGuid as a string
+## Import objectGuid as a string
 This rule imports the objectGuid from an Active Directory object and converts it to a string version of a GUID.
 
 ```xml
@@ -181,7 +181,7 @@ This rule imports the objectGuid from an Active Directory object and converts it
 </FlowRule>
 ```
 
-!! Uppercase sAMAccountName
+## Uppercase sAMAccountName
 This may not be a practical sample but show how to use conditions to only apply a flow rule to certain objects. This rule will turn accountname to all uppercase for all persons who's department is either Sales or Purchase and is located in either Beijing or New York.
 
 ```xml
@@ -203,5 +203,3 @@ This may not be a practical sample but show how to use conditions to only apply 
   <Target Name="sAMAccountName" ActionOnNullSource="None" />
 </FlowRule>
 ```
-
-
