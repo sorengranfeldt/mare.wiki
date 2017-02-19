@@ -1,9 +1,7 @@
 ## [Home](home)
+* [Installing](Installing-and-configuring)
 ## Rules
-* [What are rules?](rules)
-* [Rule definition](flow-rule)
- * [Conditions](Conditions)
-
-## Installation
-* [Installing MRE](Installing-and-configuring)
+* [Rules](flow-rule)
+* [Conditions](Conditions)
+* [Transforms](Transforms)
 * [Sample rules](sample-rules)
