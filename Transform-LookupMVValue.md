@@ -1,4 +1,3 @@
-# LookupMVValue
 This transform will do a metaverse lookup and return a value from an attribute or DN from the first metaverse object found. This can be used to, i.e. lookup a managers email or DN
 
 ```xml
