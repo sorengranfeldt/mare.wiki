@@ -20,6 +20,8 @@ The following transforms are supported -
 * [Replace](Transform-Replace)
 * [ReplaceAfter](Transform-ReplaceAfter)
 * [ReplaceBefore](Transform-ReplaceBefore)
+* [RightString](Transform-RightString)
+* [LeftString](Transform-LeftString)
 * [SetBit](Transform-SetBit)
 * [SIDToString](Transform-SIDToString)
 * [Substring](Transform-Substring)
@@ -28,6 +30,9 @@ The following transforms are supported -
 * [Trim](Transform-Trim)
 * [TrimEnd](Transform-TrimEnd)
 * [TrimStart](Transform-TrimStart)
+
+* [MultiValueConcatenate](Transform-MultiValueConcatenate)
+* [MultiValueRemoveIfNotMatch](Transform-MultiValueRemoveIfNotMatch)
 
 ## Missing a transform?
 The idea is to expand the available transforms included to make this framework really comprehensive, so I would very much like to hear from you if you are missing a transform or have an idea for a generic transform that could simplify some flow rules.
