@@ -6,24 +6,35 @@ Besides using the value of the specified source attribute, the different transfo
 
 The following transforms are supported -
 
+## Binary handling
 * [Base64ToGUID](Transform-Base64ToGuid)
+* [SIDToString](Transform-SIDToString)
+
+## Date handling
 * [FormatDate](Transform-FormatDate)
 * [IsBeforeOrAfter](Transform-IsBeforeOrAfter)
+
+## Bit handling
 * [IsBitNotSet](Transform-IsBitNotSet)
 * [IsBitSet](Transform-IsBitSet)
+* [SetBit](Transform-SetBit)
+
+## Cross-reference handling
 * [LookupMVValue](Transform-LookupMVValue)
-* [PadLeft](Transform-PadLeft)
-* [PadRight](Transform-PadRight)
+
+## Regular expressions
 * [RegexIsMatch](Transform-RegexIsMatch)
 * [RegexReplace](Transform-RegexReplace)
 * [RegexSelect](Transform-RegexSelect)
+
+# String handling
+* [LeftString](Transform-LeftString)
+* [PadLeft](Transform-PadLeft)
+* [PadRight](Transform-PadRight)
 * [Replace](Transform-Replace)
 * [ReplaceAfter](Transform-ReplaceAfter)
 * [ReplaceBefore](Transform-ReplaceBefore)
 * [RightString](Transform-RightString)
-* [LeftString](Transform-LeftString)
-* [SetBit](Transform-SetBit)
-* [SIDToString](Transform-SIDToString)
 * [Substring](Transform-Substring)
 * [ToLower](Transform-ToLower)
 * [ToUpper](Transform-ToUpper)
@@ -31,6 +42,7 @@ The following transforms are supported -
 * [TrimEnd](Transform-TrimEnd)
 * [TrimStart](Transform-TrimStart)
 
+## Multi-value handling
 * [MultiValueConcatenate](Transform-MultiValueConcatenate)
 * [MultiValueRemoveIfNotMatch](Transform-MultiValueRemoveIfNotMatch)
 
