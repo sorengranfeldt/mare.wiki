@@ -27,7 +27,7 @@ The following transforms are supported -
 * [RegexReplace](Transform-RegexReplace)
 * [RegexSelect](Transform-RegexSelect)
 
-# String handling
+## String handling
 * [LeftString](Transform-LeftString)
 * [PadLeft](Transform-PadLeft)
 * [PadRight](Transform-PadRight)
