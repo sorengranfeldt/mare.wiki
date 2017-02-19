@@ -2,7 +2,7 @@
 The [configuration] for FIM.MARE is stored in the FIM.MARE.config.xml file which much be [placed in|installing] the Extensions directory along with the FIM.MARE.dll.
 
 ## Different configuration files
-You can have separate configuration files per MA if you so wish. By copying FIM.MARE.dll to another DLL filename in the [extensions directory|installing], you will make FIM.MARE load a configuration file with the same name as the DLL followed by '.config.xml', i.e. copy FIM.MARE.dll to FIM.MARE.ma-name.dll and create a configuration file with the filename 'FIM.MARE.ma-name.config.xml'. This way you can also have different versions of FIM.MARE running.
+You can have separate configuration files per MA if you so wish. By copying FIM.MARE.dll to another DLL filename in the [extensions directory](installing), you will make FIM.MARE load a configuration file with the same name as the DLL followed by '.config.xml', i.e. copy FIM.MARE.dll to FIM.MARE.ma-name.dll and create a configuration file with the filename 'FIM.MARE.ma-name.config.xml'. This way you can also have different versions of FIM.MARE running.
 
 !! Structure of configuration file
 The overall configuration is written in XML and consist of of these elements -
