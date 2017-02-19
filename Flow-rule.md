@@ -43,7 +43,7 @@ Rule type is specified using the 'xsi:type' attribute and can be one of the foll
 * FlowRule (_this_)
 * [FlowRuleCode](FlowRuleCode)
 
-Each rule has one or more '_Source_' attributes and a '_Target_' attribute. Values flow from the source attributes to the target attribute and can be [transformed](Transforms)] after being read and before being written.
+Each rule has one or more '_Source_' attributes and a '_Target_' attribute. Values flow from the source attributes to the target attribute and can be [transformed](Transforms) after being read and before being written.
 
 ## SourceExpression element
 The SourceExpression element holds a list of one or more source elements. This element is required under each flow rule. If you configure more than one source then the values from the source (after transforms) are concatenated. This means that you can use this to construct, i.e. a DisplayName from several attributes like FirstName and LastName, like below where a DisplayName is constructed to be GRANFELDT, Soeren and the LastName is uppercased by the [transform](Transforms) 'ToUpper'.
