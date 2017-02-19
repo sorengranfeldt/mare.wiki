@@ -34,7 +34,7 @@ The Condition element and the subcondition element must have an 'Operator' type 
 You can have the following condition types specified by the 'xsi:type' attribute -
 
 * [ObjectClassMatch](Condition-ObjectClassMatch)
-* [SourceValueMatch](Confition-SourceValueMatch)
+* [SourceValueMatch](Condition-SourceValueMatch)
 * [SourceValueNotMatch](Condition-SourceValueNotMatch)
 * [Subcondition](Condition-Subcondition)
 
