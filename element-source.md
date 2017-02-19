@@ -1,4 +1,4 @@
-# <Source> element
+# Source element
 A source describes a source value to use for flowing information to a target attribute. A source value can be one of the following -
 
 * Values from one or more CS or MV attributes (depending of flow direction)
