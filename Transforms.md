@@ -1,6 +1,6 @@
-The Transforms elements can exist one time under the each [source value](Source) and under the [target](Target) value. It holds a number of transforms (see below) that are applied to either the source or the target value (before being written). A transform function could be to uppercase a string value before writing it to the target attribute value.
+The Transforms elements can exist one time under the each [source value](flow-rule) and under the [target](flow-rule) value. It holds a number of transforms (see below) that are applied to either the source or the target value (before being written). A transform function could be to uppercase a string value before writing it to the target attribute value.
 
-Values can be transformed before leaving the source and/or before being applied to the target attribute. This means that for each [flow rule](FlowRule), you can have two sets of transforms.
+Values can be transformed before leaving the source and/or before being applied to the target attribute. This means that for each [flow rule](Flow-rule), you can have two sets of transforms.
 
 Besides using the value of the specified source attribute, the different transform function may require additional configuration and settings. For information on how to configure the different transforms, see the individual transform functions below.
 
