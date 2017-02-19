@@ -3,7 +3,7 @@ FIM/MIM R2 MA Rules Extension Framework (hereafter FIM.MARE) is a framework for 
 
 It enables FIM administrators to, declaratively, create advanced [flow rules](flow-rule) with a vast number of [transform functions](transforms) and even [conditions](conditions) for FIM2010 R2. This framework can be used as a replacement for Synchronization Rules (SR's) or as a supplement to these by using the FIM Synchronization Service to [setup](installing-and-configuring) the advanced rules.
 
-FIM.MARE reads declared flow rules from an XML [configuration file|Configuration], which contains information about the management agent rules available.
+FIM.MARE reads declared flow rules from an XML [configuration file](Structure of the configuration file) which contains information about the management agent rules available.
 
 ***
 
