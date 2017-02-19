@@ -29,5 +29,5 @@ The following transforms are supported -
 * [TrimEnd]
 * [TrimStart]
 
-## Missing a transforms
+## Missing a transform?
 The idea is to expand the available transforms included to make this framework really comprehensive, so I would very much like to hear from you if you are missing a transform or have an idea for a generic transform that could simplify some flow rules.
