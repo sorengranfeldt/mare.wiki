@@ -1,4 +1,3 @@
-# Installing FIM.MARE
 To install the FIM.MARE framework, all you have to do is copy the FIM.MARE.dll and the FIM.MARE.config.xml to the Extensions directory on your FIM/MIM Synchronization Service server.
 
 ![](images/extensions-dir.png)
