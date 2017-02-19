@@ -49,7 +49,7 @@ Each rule has one or more [source|Source] attributes and a [target|Target] attri
 The SourceList element holds a list of one or more source elements. This element is required under each flow rule. If you configure more than one source then the values from the source (after transforms) are concatenated. This means that you can use this to construct, i.e. a DisplayName from several attributes like FirstName and LastName, like below where a DisplayName is constructed to be GRANFELDT, Soeren and the LastName is uppercased by the [transform](Transforms) 'ToUpper'.
 
 ```xml
-<SourceExpression>
+<SourceList>
   <Source Name="LastName" xsi:type="Attribute">
     <Transforms>
       <Transform xsi:type="ToUpper"/>
@@ -57,7 +57,7 @@ The SourceList element holds a list of one or more source elements. This element
   </Source>
   <Source Value=" ," xsi:type="Constant"/>
   <Source Name="FirstName" xsi:type="Attribute"/>
-</SourceExpression>
+</SourceList>
 ```
 
 ## Source element
