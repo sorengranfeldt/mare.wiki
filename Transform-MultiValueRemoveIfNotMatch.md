@@ -6,4 +6,4 @@ This transform removes any entries from a multivalue that do not match the speci
 
 This transform has one parameter -
 
-* _Pattern_ - The text used to separate each value from the multivalue.
+* _Pattern_ - this is the regular expression pattern to remove any value that do not match
