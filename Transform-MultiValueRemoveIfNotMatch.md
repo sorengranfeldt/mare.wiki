@@ -6,4 +6,4 @@ This transform removes any entries from a multivalue that do not match the speci
 
 This transform has one parameter -
 
-* _Pattern_ - any values not matching this regular expression pattern are removed
+* _Pattern_ - any values not matching this regular expression pattern are removed.
