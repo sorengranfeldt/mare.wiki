@@ -17,7 +17,7 @@ Read more about -
 
 You can find some [samples rules](sample-rules) to maybe give you a better idea of the flexibility of the framework.
 
-**IMPORTANT** - this framework is continuously being extended, so if you have any ideas or suggestions, please do not hesitate to get in touch. 
+**IMPORTANT** - this framework is continuously being extended, so if you have any ideas or suggestions, please do not hesitate to get in touch. If you have an idea or request, please shout out. The idea is to expand the number of rules included to make this framework really comprehensive, so I would very much like to hear from you if you are missing a functionality.
 
 _Enjoy,_
 _Søren Granfeldt_
