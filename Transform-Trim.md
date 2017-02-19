@@ -1,4 +1,4 @@
-This transform will leading and trailing spaces.
+This transform will remove leading and trailing spaces.
 
 ```xml
 <Transform xsi:type="Trim" />
