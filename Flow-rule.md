@@ -7,7 +7,7 @@ You can have several rules with the same name and use [conditions|Conditions] to
 Each rule consists of the following elements -
 
 * [Conditions](Conditions) _(optional)_
-* [SourceExpression|SourceExpression] (contains one or more [sources|Source])
+* [SourceList] (contains one or more [sources|Source])
 * [Target]
 
 A typical rule looks like this
