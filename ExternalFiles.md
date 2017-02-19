@@ -1,2 +1,1 @@
-# ExternalFiles element
-_RESERVED FOR FUTURE USE_
+_COMING IN NEXT VERSION_
