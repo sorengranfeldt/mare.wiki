@@ -13,4 +13,4 @@ The name that you specify for your [flow rule|FlowRule] is the same name that yo
 
 ![](images/Attribute-Flow2.png)
 
-Also, remember to mark all relevant attributes (from CS and MV) as dependencies. This includes, not only the attributes that you use for your flows but also any attributes that you use for [conditions|Conditions] as these need to be available to the framework for evaluation.
+Also, remember to mark all relevant attributes (from CS and MV) as dependencies. This includes, not only the attributes that you use for your flows but also any attributes that you use for [conditions](Conditions) as these need to be available to the framework for evaluation.
