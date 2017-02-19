@@ -1,4 +1,3 @@
-# IsBitNotSet
 This transform can be used to examine whether a particular bit is not set in a source value (must be a number or a value that can be converted to a value).
 
 ```xml
