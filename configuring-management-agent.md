@@ -9,7 +9,7 @@ Once this is in place, you can move to the 'Configure Attribute Flow' and start 
 
 ![](images/Attribute-Flow1.png)
 
-The name that you specify for your [flow rule|FlowRule] is the same name that you specify in the 'Advanced Import/Export Attribute Flow Options' under 'Flow rule name'. Remember that the name is case-sensitive, so use the same exact casing as in the XML.
+The name that you specify for your [flow rule](element-FlowRule) is the same name that you specify in the 'Advanced Import/Export Attribute Flow Options' under 'Flow rule name'. Remember that the name is case-sensitive, so use the same exact casing as in the XML.
 
 ![](images/Attribute-Flow2.png)
 
