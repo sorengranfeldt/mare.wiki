@@ -3,7 +3,7 @@ The overall configuration is written in XML and consists of these elements -
 * _Rules_ element - Must be the first element in the file and can only exist once.
 * _ExternalFiles_ element - is a subelement to the Rules element and must exist only once.
 * _ManagementAgent_ element - is a subelement to the Rules element and can exist one or more times.
-* [FlowRule](FlowRule) element - is a subelement to the ManagementAgent element and can exist one or more times.
+* [FlowRule](Flow-rule) element - is a subelement to the ManagementAgent element and can exist one or more times.
 
 The overall configuration XML document must follow this structure -
 
