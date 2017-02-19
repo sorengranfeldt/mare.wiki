@@ -1,4 +1,3 @@
-# SourceValueNotMatch
 This condition type can be used to limit the scope of a flow rule to objects where an attribute value does not match a certain value. The matching using regular expressions to check to an attribute value.
 
 A condition of this type could look like this -
