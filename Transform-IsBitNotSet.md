@@ -7,5 +7,3 @@ This transform can be used to examine whether a particular bit is not set in a s
 This transform has one parameter -
 
 * _BitPosition_ - The zero-based bit position to check.
-
-See more under [sample rules|Sample Rules].
