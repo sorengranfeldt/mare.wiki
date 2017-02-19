@@ -1,4 +1,4 @@
-This transform will trailing spaces.
+This transform will remove trailing spaces.
 
 ```xml
 <Transform xsi:type="TrimEnd" />
