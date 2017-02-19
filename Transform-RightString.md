@@ -1,7 +1,7 @@
 This transform returns a substring with the 'CharactersToGet' rightmost characters from the source. If there are less characters in the string/source than the specified number, the entire source is returned.
 
 ```xml
-<Transform xsi:type="Replace" OldValue="Mr." NewValue="Sir" />
+<Transform xsi:type="RightString" CharactersToGet="7" />
 ```
 
 This transform has one parameter -
