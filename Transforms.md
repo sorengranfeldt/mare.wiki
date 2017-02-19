@@ -7,27 +7,27 @@ Besides using the value of the specified source attribute, the different transfo
 The following transforms are supported -
 
 * [Base64ToGUID](Transform-Base64ToGuid)
-* [FormatDate]
-* [IsBeforeOrAfter]
-* [IsBitNotSet]
-* [IsBitSet]
-* [LookupMVValue]
-* [PadLeft]
-* [PadRight]
-* [RegexIsMatch]
-* [RegexReplace]
-* [RegexSelect]
-* [Replace]
-* [ReplaceAfter]
-* [ReplaceBefore]
-* [SetBit]
-* [SIDToString]
-* [Substring]
-* [ToLower]
-* [ToUpper]
-* [Trim]
-* [TrimEnd]
-* [TrimStart]
+* [FormatDate](Transform-FormatDate)
+* [IsBeforeOrAfter](Transform-IsBeforeOrAfter)
+* [IsBitNotSet](Transform-IsBitNotSet)
+* [IsBitSet](Transform-IsBitSet)
+* [LookupMVValue](Transform-LookupMVValue)
+* [PadLeft](Transform-PadLeft)
+* [PadRight](Transform-PadRight)
+* [RegexIsMatch](Transform-RegexIsMatch)
+* [RegexReplace](Transform-RegexReplace)
+* [RegexSelect](Transform-RegexSelect)
+* [Replace](Transform-Replace)
+* [ReplaceAfter](Transform-ReplaceAfter)
+* [ReplaceBefore](Transform-ReplaceBefore)
+* [SetBit](Transform-SetBit)
+* [SIDToString](Transform-SIDToString)
+* [Substring](Transform-Substring)
+* [ToLower](Transform-ToLower)
+* [ToUpper](Transform-ToUpper)
+* [Trim](Transform-Trim)
+* [TrimEnd](Transform-TrimEnd)
+* [TrimStart](Transform-TrimStart)
 
 ## Missing a transform?
 The idea is to expand the available transforms included to make this framework really comprehensive, so I would very much like to hear from you if you are missing a transform or have an idea for a generic transform that could simplify some flow rules.
