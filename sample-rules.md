@@ -1,5 +1,4 @@
-# Sample flow rules
-The samples below shows different ways of using the [flow rules|FlowRule] to construct advanced flow of data between connector space and metaverse objects.
+The samples below shows different ways of using the [flow rules](Flow-rule) to construct advanced flow of data between connector space and metaverse objects.
 
 ## Import whenCreated from Active Directory
 This rule can be used with the AD MA to import the create date (whenCreated) from  Active Directory and convert that specific date to a FIM/MIM usable format
