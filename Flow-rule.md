@@ -7,8 +7,8 @@ You can have several rules with the same name and use [conditions|Conditions] to
 Each rule consists of the following elements -
 
 * [Conditions](Conditions) _(optional)_
-* [SourceList] (contains one or more [sources|Source])
-* [Target]
+* _SourceExpression_ (contains one or more sourcesource)
+* _Target_
 
 A typical rule looks like this
 
@@ -18,7 +18,7 @@ A typical rule looks like this
     <Condition></Condition>
     ...
   </Conditions>
-  <SourceList>
+  <SourceExpression>
     <Source Name="AccountName">
       <Transforms>
         <Transform xsi:type="Trim"/>
@@ -26,30 +26,30 @@ A typical rule looks like this
         ...
       </Transforms>
     </Source>
-  </SourceList>
+  </SourceExpression>
   <Target Name="sAMAccountName" ActionOnNullSource="None" />
 </FlowRule>
 ```
 
 Each rule must have these attributes -
 
-* Name (required; used as the name of the flow rule specified in the Synchronization Manager)
-* Direction (required; must be either 'Import' or 'Export')
-* xsi:type (required; see below)
+* _Name_ (required; used as the name of the flow rule specified in the Synchronization Manager)
+* _Direction_ (required; must be either '_Import_' or '__Export__')
+* _xsi:type_ (required; see below)
 
-Each rule is linked to a [Management Agent|ManagementAgent] and you can have many rules under each MA.
+Each rule is linked to a Management Agent and you can have many rules under each MA.
 
 Rule type is specified using the 'xsi:type' attribute and can be one of the following -
-* [FlowRule]
-* [FlowRuleCode]
+* FlowRule
+* [FlowRuleCode](FlowRuleCode)
 
-Each rule has one or more [source|Source] attributes and a [target|Target] attribute. Values flow from the source attributes to the target attribute and can be [transformed|Transforms] after being read and before being written.
+Each rule has one or more '_Source_' attributes and a '_Target_' attribute. Values flow from the source attributes to the target attribute and can be [transformed](Transforms)] after being read and before being written.
 
-## SourceList element
-The SourceList element holds a list of one or more source elements. This element is required under each flow rule. If you configure more than one source then the values from the source (after transforms) are concatenated. This means that you can use this to construct, i.e. a DisplayName from several attributes like FirstName and LastName, like below where a DisplayName is constructed to be GRANFELDT, Soeren and the LastName is uppercased by the [transform](Transforms) 'ToUpper'.
+## SourceExpression element
+The SourceExpression element holds a list of one or more source elements. This element is required under each flow rule. If you configure more than one source then the values from the source (after transforms) are concatenated. This means that you can use this to construct, i.e. a DisplayName from several attributes like FirstName and LastName, like below where a DisplayName is constructed to be GRANFELDT, Soeren and the LastName is uppercased by the [transform](Transforms) 'ToUpper'.
 
 ```xml
-<SourceList>
+<SourceExpression>
   <Source Name="LastName" xsi:type="Attribute">
     <Transforms>
       <Transform xsi:type="ToUpper"/>
@@ -57,7 +57,7 @@ The SourceList element holds a list of one or more source elements. This element
   </Source>
   <Source Value=" ," xsi:type="Constant"/>
   <Source Name="FirstName" xsi:type="Attribute"/>
-</SourceList>
+</SourceExpression>
 ```
 
 ## Source element
