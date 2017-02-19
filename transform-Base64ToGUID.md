@@ -5,4 +5,4 @@ This transform converts a base 64 encoded string into a regular GUID.
 <Transform xsi:type="Base64ToGUID" />
 ```
 
-See more under [sample rules|Sample Rules].
+See more under [sample rules](sample-rules).
