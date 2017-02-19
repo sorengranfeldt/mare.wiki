@@ -8,11 +8,10 @@ FIM.MARE reads declared flow rules from an XML [configuration file|Configuration
 ***
 
 Read more about -
-* [Installing FIM.MARE](installing)
-* The [configuration](configuration-file) file
-* Defining [flow rules](rules)
+* [Installing and configuring FIM.MARE](Installing-and-configuring)
+* Defining [flow rules](flow-rule)
 * [Samples rules](sample-rules)
-* [Configuring MA's](configuring-management-agent) to use FIM.MARE
+* [Configuring MA's](Installing-and-configuring) to use FIM.MARE
 * [Troubleshooting](Troubleshooting)
 
 You can find some [samples rules](sample-rules) to maybe give you a better idea of the flexibility of the framework.
