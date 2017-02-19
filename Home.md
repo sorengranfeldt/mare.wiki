@@ -10,6 +10,7 @@ FIM.MARE reads declared flow rules from an XML [configuration file](Structure of
 Read more about -
 * [Installing and configuring FIM.MARE](Installing-and-configuring)
 * Defining [flow rules](flow-rule)
+* [Deprovisioning](Deprovisioning)
 * [Samples rules](sample-rules)
 * [Configuring MA's](Installing-and-configuring) to use FIM.MARE
 * [Troubleshooting](Troubleshooting)
