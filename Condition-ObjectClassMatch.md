@@ -1,4 +1,3 @@
-# ObjectClassMatch
 This condition type can be used to limit the scope of a flow rule to a specific object class. The matching uses regular expressions to check the objectclass.
 
 A condition of this type could look like this -
