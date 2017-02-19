@@ -1,4 +1,3 @@
-# SubCondition
 The subcondition type can be used to group conditions together as an 'Or' or an 'And' condition. By using this you can create very complex conditions that must be met. 
 
 A condition of this type could look like this -
