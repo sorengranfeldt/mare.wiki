@@ -7,7 +7,7 @@ Besides using the value of the specified source attribute, the different transfo
 
 The following transforms are supported -
 
-* [Base64ToGUID]
+* [Base64ToGUID](transform-base64toguid)
 * [FormatDate]
 * [IsBeforeOrAfter]
 * [IsBitNotSet]
