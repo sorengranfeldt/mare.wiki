@@ -20,4 +20,27 @@ And if you have implemented, i.e. the MapAttributesForImport entrypoint in your 
 ```
 The custom DLL is called with FlowRuleName set to the name (i.e. 'DecryptSsn') of the flowrule and the CSEntry and the MVEntry containing the values of the source attributes and the target attributes is also handed to the custom DLL. All processing and handling is expected to be done by the code in the custom DLL.
 
+Below you can find the implementation in the custom DLL for the example here -
+
+```C#
+void IMASynchronization.MapAttributesForImport(string FlowRuleName, CSEntry csentry, MVEntry mventry)
+{
+    switch (FlowRuleName.ToLower())
+    {
+        case "decryptssn":
+            string sourceAttr = "extensionAttribute3";
+            string targetAttr = "cprNumber";
+            if (csentry[sourceAttr].IsPresent)
+            {
+                mventry[targetAttr].Value = e.Decrypt(csentry[sourceAttr].StringValue, key);
+            }
+            else
+            {
+                mventry[targetAttr].Delete();
+            }
+            break;
+    }
+}
+```
+
 No transform or similar applies to this type of flow rule.
