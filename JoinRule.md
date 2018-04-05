@@ -1,6 +1,6 @@
 A JoinRule generate a value based on the CSEntry attribute values that will be used to search the metaverse for a join candidate. The current implementation in JoinRule only supports returning of one value.
 
-You can use all [transforms](transforms) to generate value using SourceExpression as you do for creating [flow rules)(flow-rules).
+You can use all [transforms](transforms) to generate value using SourceExpression as you do for creating [Flow Rules](flow-rule).
 
 The examples below creates a value that will be used to search for an MVEntry object to join with a CSEntry object. In this example, the objects in the metaverse have an accountname attribute without a preceeding domain name. So the values returned from the connector space is an accountname where the domain is removed using the [RegexReplace](Transform-RegexReplace) transform.
 
