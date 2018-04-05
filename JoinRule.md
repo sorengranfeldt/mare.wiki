@@ -1,3 +1,4 @@
+_Supported from version 1.1.1159 and later_
 A JoinRule generate a value based on the CSEntry attribute values that will be used to search the metaverse for a join candidate. The current implementation in JoinRule only supports returning of one value.
 
 You can use all [transforms](transforms) to generate value using SourceExpression as you do for creating [Flow Rules](flow-rule).
