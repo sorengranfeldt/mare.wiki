@@ -1,6 +1,7 @@
 ## [Home](home)
 * [Installing](Installing-and-configuring)
-* [Rules](flow-rule)
+* [Flow Rules](flow-rule)
+* [Join Rules](joinrule)
 * [Deprovisioning](Deprovisioning)
 * [Conditions](Conditions)
 * [Transforms](Transforms)
