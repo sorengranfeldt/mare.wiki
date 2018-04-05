@@ -1,5 +1,4 @@
-## coming in next version
-Documentation pending
+Feature planned for next version. Documentation pending
 
 ```xml
 <JoinRule Name="CleanAccountName">
