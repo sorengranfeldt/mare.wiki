@@ -11,4 +11,18 @@ This transform has three parameters.
 * _FromFormat_ - The date format used to parse the source date. This is only needed when source is a date, not when source is a file time.
 * _ToFormat_ - The date format to output.
 
+The example below imports and converts whenCreated from Active Directory to the metaverse -
+
+```xml
+<FlowRule Name="WhenCreated" Direction="Import" xsi:type="FlowRule">
+  <SourceExpression>
+    <Source Name="whenCreated" xsi:type="Attribute">
+      <Transforms>
+        <Transform xsi:type="FormatDate" FromFormat="yyyyMMddHHmmss.0Z" DateType="DateTime" ToFormat="yyyy-MM-dd hh:MM:ss"/>
+      </Transforms>
+    </Source>
+  </SourceExpression>
+  <Target Name="adWhenCreated" ActionOnNullSource="Delete" />
+</FlowRule>
+```
 
