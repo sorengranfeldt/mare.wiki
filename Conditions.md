@@ -1,6 +1,6 @@
 By applying conditions to a flow rule, you can limit the scope of the flow rule to only be applied to certain objects. This way you can have more flow rules with the same name and have different flows for the same objects on the same Management Agent. An example of this could be to flow a special text to the 'description' attribute of only disabled users and another text to that same attribute for enabled users.
 
-Conditions for a [flow rule](Flow rule) can have subconditions with a different operator, allowing you to build very complex conditions for a rule. A sample condition for a rule could look like this -
+Conditions for a [flow rules](flow-rule) can have subconditions with a different operator, allowing you to build very complex conditions for a rule. A sample condition for a rule could look like this -
 
 ```xml
 <FlowRule Name="AccountName" Direction="Export" xsi:type="FlowRule">
@@ -38,4 +38,4 @@ You can have the following condition types specified by the 'xsi:type' attribute
 * [SourceValueNotMatch](Condition-SourceValueNotMatch)
 * [Subcondition](Condition-Subcondition)
 
-If no [flow rule](Flow rule) with valid conditions can be found, a [DeclineMappingException](https://msdn.microsoft.com/en-us/library/windows/desktop/ms695475%28v=vs.85%29.aspx) is thrown. This exception is thrown to allow attributes from a management agent with a lower precedence to flow to the metaverse - or for another flow rule to be applied.
+If no [flow rules](flow-rule) with valid conditions can be found, a [DeclineMappingException](https://msdn.microsoft.com/en-us/library/windows/desktop/ms695475%28v=vs.85%29.aspx) is thrown. This exception is thrown to allow attributes from a management agent with a lower precedence to flow to the metaverse - or for another flow rule to be applied.
