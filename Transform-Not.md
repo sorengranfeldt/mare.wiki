@@ -3,3 +3,17 @@ This transform can be used inverse a bit on a source value (must be a boolean or
 ```xml
 <Transform xsi:type="Not" />
 ```
+The sample rule below flips/not's an active boolean from metaverse and flows it to the Deactivated boolean attribute in the connected system.
+```xml
+<FlowRule Name="Deactivated" Direction="Export" xsi:type="FlowRule">
+  <SourceExpression>
+    <Source Name="IsActive" xsi:type="Attribute">
+      <Transforms>
+        <Transform xsi:type="Not"/>
+      </Transforms>
+    </Source>
+  </SourceExpression>
+  <Target Name="Deactivated" ActionOnNullSource="Delete" />
+</FlowRule>
+
+```
