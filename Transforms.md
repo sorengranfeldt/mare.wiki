@@ -19,6 +19,9 @@ The following transforms are supported -
 * [IsBitSet](Transform-IsBitSet)
 * [SetBit](Transform-SetBit)
 
+## Boolean handling
+* [Not](Transform-Not)
+
 ## Cross-reference handling
 * [LookupMVValue](Transform-LookupMVValue)
 
