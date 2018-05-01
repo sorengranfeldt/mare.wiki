@@ -4,6 +4,14 @@ To install the FIM.MARE framework, all you have to do is copy the FIM.MARE.dll a
 
 The extensions directory is typically located in C:\Program Files\Microsoft Forefront Identity Manager\2010\Synchronization Service\Extensions
 
+> *IMPORTANT*_ - This kit requires an eventlog source named 'FIM.MARE' in the Application log on the FIM Synchronization Server. You should create the event log source prior to using the FIM.MARE.dll.
+
+This PowerShell command creates the required event log and event source on FIM Synchronization Service computer (requires PowerShell 3.0 or higher and must run with administrative privileges) -
+
+```Powershell
+New-EventLog -Source "FIM.MARE" -LogName Application
+```
+
 # Configuring the Management Agent
 On each Management Agent that you wish to use to FIM.MARE.dll, you need to add the FIM.MARE.dll (or your copy) as the 'Rules extension name' of that MA.
 
