@@ -202,3 +202,21 @@ This may not be a practical sample but show how to use conditions to only apply 
   <Target Name="sAMAccountName" ActionOnNullSource="None" />
 </FlowRule>
 ```
+## Flip only the enabled/disabled bit in userAccountControl and leave the rest
+This rule sets bit 2 in the existing userAccountControl in the connector space on export, if the isActive metaverse attribute is false. Notice the RetrieveFrom attribute on the Source element, that specifies that the value to transfrom should come from the CS and not from the MV, even though this is an export rule.
+
+```xml
+<FlowRule Name="UserAccountControl" Direction="Export" xsi:type="FlowRule">
+	<Conditions Operator="And">
+		<Condition xsi:type="SourceValueMatch" Source="MVEntry" AttributeName="isActive" Pattern="^false$" />
+	</Conditions>
+	<SourceExpression>
+		<Source Name="userAccountControl" xsi:type="Attribute" RetrieveFrom="CS">
+			<Transforms>
+				<Transform xsi:type="SetBit" BitPosition="1" Value="true" />
+			</Transforms>
+		</Source>
+	</SourceExpression>
+	<Target Name="userAccountControl" ActionOnNullSource="None" />
+</FlowRule>
+```
