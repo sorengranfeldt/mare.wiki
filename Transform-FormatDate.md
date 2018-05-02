@@ -2,7 +2,7 @@ This transform format dates from a specific format to another format. It will al
 
 ```xml
 <Transform xsi:type="FormatDate" DateType="FileTimeUTC" ToFormat="yyyy-MM-dd hh:MM:ss"/>
-<Transform xsi:type="FormatDate" DateType="DateTime" FromFormat="yyyy-MM-dd" ToFormat="yyyy-MM-dd hh:MM:ss"/>
+<Transform xsi:type="FormatDate" DateType="DateTime" FromFormat="yyyy-MM-dd" ToFormat="yyyy-MM-dd HH:mm:ss"/>
 ```
 
 This transform has three parameters.
@@ -18,7 +18,7 @@ The example below imports and converts whenCreated from Active Directory to the 
   <SourceExpression>
     <Source Name="whenCreated" xsi:type="Attribute">
       <Transforms>
-        <Transform xsi:type="FormatDate" FromFormat="yyyyMMddHHmmss.0Z" DateType="DateTime" ToFormat="yyyy-MM-dd hh:MM:ss"/>
+        <Transform xsi:type="FormatDate" FromFormat="yyyyMMddHHmmss.0Z" DateType="DateTime" ToFormat="yyyy-MM-dd HH:mm:ss"/>
       </Transforms>
     </Source>
   </SourceExpression>
