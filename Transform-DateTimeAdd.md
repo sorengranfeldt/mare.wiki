@@ -30,6 +30,6 @@ The example below imports and converts whenCreated from Active Directory and add
 	</SourceExpression>
 	<Target Name="whenCreatedAD" ActionOnNullSource="Delete" />
 </FlowRule>
-
-</FlowRule>
 ```
+
+_This transform is available from version 1.1.2158 and on_
