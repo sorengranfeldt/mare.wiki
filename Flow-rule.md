@@ -84,6 +84,11 @@ and a typical constant source value looks like this -
 ```xml
 <Source xsi:type="Constant" Value=" <text or number> "/>
 ```
+You can also specify the attribute 'RetrieveFrom' (use values CS or MV) on the Source element to be able to get an attribute value from the Connectorspace (CS) for export flow rules or to get an attribute value from the Metaverse (MV) on import rules. This can be interesting if you only want to change a single bit in an existing CS value (i.e. userAccountControl). If you want to do this, a source element could look like this -
+
+```xml
+<Source Name="userAccountControl" xsi:type="Attribute" RetrieveFrom="CS">
+```
 
 Please note that transforms cannot be applied to constants, only to attribute values.
 
