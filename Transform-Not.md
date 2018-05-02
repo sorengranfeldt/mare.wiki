@@ -15,5 +15,6 @@ The sample rule below flips/not's an active boolean from metaverse and flows it 
   </SourceExpression>
   <Target Name="Deactivated" ActionOnNullSource="Delete" />
 </FlowRule>
-
 ```
+
+_This transform is available from version 1.1.2158 and on_
