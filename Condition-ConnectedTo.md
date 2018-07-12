@@ -6,6 +6,6 @@ A condition of this type could look like this -
 <Condition xsi:type="ConnectedTo" Source="MVEntry" MA="HR" />
 ```
 
-The attribute 'Source' can only have the value of 'MVEntry'.
+The attribute 'Source' can only have the value of 'MVEntry'. The attribute 'MA' holds the name of the MA to check against.
 
-The attribute 'MA' holds the name of the MA to check against.
+> Available from version 1.2 and later
