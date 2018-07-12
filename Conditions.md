@@ -33,11 +33,13 @@ The Condition element and the subcondition element must have an 'Operator' type 
 
 You can have the following condition types specified by the 'xsi:type' attribute -
 
+* [Subcondition](Condition-Subcondition)
 * [ObjectClassMatch](Condition-ObjectClassMatch)
 * [SourceValueMatch](Condition-SourceValueMatch)
 * [SourceValueNotMatch](Condition-SourceValueNotMatch)
 * [IsPresent](Condition-IsPresent)
 * [IsNotPresent](Condition-IsNotPresent)
-* [Subcondition](Condition-Subcondition)
+* [ConnectedTo](Condition-ConnectedTo)
+* [NotConnectedTo](Condition-NotConnectedTo)
 
 If no [flow rules](flow-rule) with valid conditions can be found, a [DeclineMappingException](https://msdn.microsoft.com/en-us/library/windows/desktop/ms695475%28v=vs.85%29.aspx) is thrown. This exception is thrown to allow attributes from a management agent with a lower precedence to flow to the metaverse - or for another flow rule to be applied.
