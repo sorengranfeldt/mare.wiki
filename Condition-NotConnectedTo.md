@@ -7,3 +7,5 @@ A condition of this type could look like this -
 ```
 
 The attribute 'Source' can only have the value of 'MVEntry'. The attribute 'MA' holds the name of the MA to check against.
+
+> Available from version 1.2 and later
