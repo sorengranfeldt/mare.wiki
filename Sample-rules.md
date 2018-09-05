@@ -220,3 +220,30 @@ This rule sets bit 2 in the existing userAccountControl in the connector space o
 	<Target Name="userAccountControl" ActionOnNullSource="None" />
 </FlowRule>
 ```
+## Update or delete mobile phone conditionally whether or not the user is a CRM user
+This rule is specified twice but with different conditions. If the user has a True value in the 'isCrmUser' attribute then the first rule is applied and the mobile number is exported. However, if the user does not have a True value in the 'isCrmUser' attribute then the second rule is applied and the mobile number is cleared (deleted) on export.
+```xml
+<!-- mobile begin -->
+<FlowRule Name="Mobile" Direction="Export" xsi:type="FlowRule">
+  <Conditions Operator="Or">
+    <Condition xsi:type="SourceValueMatch" Source="MVEntry" AttributeName="isCrmUser" Pattern="^True" />
+  </Conditions>
+  <SourceExpression>
+    <Source Name="mobile" xsi:type="Attribute">
+      <Transforms/>
+    </Source>
+  </SourceExpression>
+  <Target Name="MobilePhone" ActionOnNullSource="Delete" DefaultValue="true"/>
+</FlowRule>
+
+<FlowRule Name="Mobile" Direction="Export" xsi:type="FlowRule">
+  <Conditions Operator="Or">
+    <Condition xsi:type="SourceValueNotMatch" Source="MVEntry" AttributeName="isCrmUser" Pattern="^True" />
+  </Conditions>
+  <SourceExpression>
+    <Source xsi:type="Constant" Value=""/>
+  </SourceExpression>
+  <Target Name="MobilePhone" ActionOnNullSource="Delete" DefaultValue=""/>
+</FlowRule>
+<!-- mobile end -->
+```
