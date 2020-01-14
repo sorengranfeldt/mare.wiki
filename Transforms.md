@@ -13,6 +13,7 @@ The following transforms are supported -
 ## Date handling
 * [FormatDate](Transform-FormatDate)
 * [IsBeforeOrAfter](Transform-IsBeforeOrAfter)
+* [ToFileTimeUTC](ToFileTimeUTC)
 
 ## Bit handling
 * [IsBitNotSet](Transform-IsBitNotSet)
