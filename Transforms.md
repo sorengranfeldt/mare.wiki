@@ -8,6 +8,7 @@ The following transforms are supported -
 
 ## Binary handling
 * [Base64ToGUID](Transform-Base64ToGuid)
+* [Base64ToGUIDFormat](Base64ToGUIDFormat)
 * [SIDToString](Transform-SIDToString)
 
 ## Date handling
