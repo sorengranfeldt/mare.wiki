@@ -5,6 +5,6 @@ This transform converts a base 64 encoded string into a regular GUID. There is a
 ```
 
 This transform takes one optional parameter -
-* FormatSpecifier - (optional) This is a format specifier to format GUID to a specific format. For a reference of format specifiers, see [format specifiers](https://docs.microsoft.com/en-us/dotnet/api/system.guid.tostring?view=netframework-4.8)
+* FormatSpecifier - _(optional)_ This is a format specifier to format GUID to a specific format. For a reference of format specifiers, see [format specifiers](https://docs.microsoft.com/en-us/dotnet/api/system.guid.tostring?view=netframework-4.8)
 
 > Available from version 1.2.2612
