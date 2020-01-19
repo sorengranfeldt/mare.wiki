@@ -11,15 +11,15 @@ This transform takes one optional parameter -
 This sample imports the ObjectGUID from Active Directory and formats the result as a string in the format 32 digits separated by hyphens -
 
 ```xml
-<FlowRule Name="GUIDString" Direction="Import" xsi:type="FlowRule">
+<FlowRule Name="GUIDToStringFormatted" Direction="Import" xsi:type="FlowRule">
   <SourceExpression>
-    <Source Name="objectGuid" xsi:type="Attribute">
+    <Source Name="objectGUID" xsi:type="Attribute">
       <Transforms>
-        <Transform xsi:type="Base64ToGUIDFormat" FromFormat="D" />
+        <Transform xsi:type="Base64ToGUIDFormat" FormatSpecifier="D" />
       </Transforms>
     </Source>
   </SourceExpression>
-  <Target Name="objectGuidString" ActionOnNullSource="Delete" />
+  <Target Name="objectGUIDFormatted" ActionOnNullSource="Delete" />
 </FlowRule>
 ```
 
