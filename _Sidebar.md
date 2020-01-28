@@ -1,5 +1,6 @@
 ## [Home](home)
 * [Installing](Installing-and-configuring)
+* [Configuration File Structure](Structure-of-the-configuration-file)
 * [Flow Rules](flow-rule)
 * [Join Rules](joinrule)
 * [Deprovisioning](Deprovisioning)
