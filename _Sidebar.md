@@ -8,4 +8,3 @@
 * [Conditions](Conditions)
 * [Transforms](Transforms)
 * [Sample rules](sample-rules)
-
