@@ -2,8 +2,10 @@
 * [Installing](Installing-and-configuring)
 * [Configuration File Structure](Structure-of-the-configuration-file)
 * [Flow Rules](flow-rule)
+  *  [FlowRuleCode](FlowRuleCode.md) 
 * [Join Rules](joinrule)
 * [Deprovisioning](Deprovisioning)
 * [Conditions](Conditions)
 * [Transforms](Transforms)
 * [Sample rules](sample-rules)
+
