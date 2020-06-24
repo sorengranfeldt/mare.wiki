@@ -23,6 +23,7 @@ The following transforms are supported -
 
 ## Boolean handling
 * [Not](Transform-Not)
+* [ConvertFromTrueFalse](Transform-ConvertFromTrueFalse)
 
 ## Cross-reference handling
 * [LookupMVValue](Transform-LookupMVValue)
@@ -48,6 +49,7 @@ The following transforms are supported -
 * [Trim](Transform-Trim)
 * [TrimEnd](Transform-TrimEnd)
 * [TrimStart](Transform-TrimStart)
+* [Word](Transform-Word)
 
 ## Multi-value handling
 * [MultiValueConcatenate](Transform-MultiValueConcatenate)
