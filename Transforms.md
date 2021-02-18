@@ -55,6 +55,7 @@ The following transforms are supported -
 * [MultiValueConcatenate](Transform-MultiValueConcatenate)
 * [MultiValueRemoveIfNotMatch](Transform-MultiValueRemoveIfNotMatch)
 * [MultiValueRemoveIfMatch](Transform-MultiValueRemoveIfMatch)
+* [MultiValueReplace](Transform-MultiValueReplace)
 
 ## Missing a transform?
 The idea is to expand the available transforms included to make this framework really comprehensive, so I would very much like to hear from you if you are missing a transform or have an idea for a generic transform that could simplify some flow rules.
