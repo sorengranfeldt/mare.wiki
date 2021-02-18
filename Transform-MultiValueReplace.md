@@ -9,4 +9,4 @@ This transform has two parameters.
 * _OldValue_ - The string to be replaced. 
 * _NewValue_ - The string to replace all occurrences of oldValue. 
 
-> Available from version 1.2.2626
+_Available from version 1.2.2626 and on_
