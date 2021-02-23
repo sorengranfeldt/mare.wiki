@@ -67,6 +67,7 @@ A source describes a source value to use for flowing information to a target att
 On each source element, you must specify type using the attribute 'xsi:type' attribute. Possible values are -
 
 * Attribute - for CSEntry/imports  rules: The name of the source attribute can be either the name of the actual attribute or one of the following special values, [DN], [RDN], [ObjectType] or [ConnectionChangeTime]. For MVEntry/exports  rules: The name of the source attribute can be either the name of the actual attribute or one of the following special values, [DN], [ObjectType]
+* MultiValueAttribute
 * Constant
 
 A typical attribute source value is specified like this -
