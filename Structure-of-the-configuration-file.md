@@ -33,7 +33,7 @@ The rules element must be the root element of the configuration file and can onl
 * _ManagementAgent_
 * [FlowRule](flow-rule)
 * [JoinRule](JoinRule)
-* [ExternalFiles](ExternalFile)
+* [ExternalFiles](ExternalFiles)
 
 
 ## ManagementAgent element
