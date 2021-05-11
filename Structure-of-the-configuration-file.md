@@ -30,8 +30,11 @@ The overall configuration XML document must follow this structure -
 ## Rules element
 The rules element must be the root element of the configuration file and can only contain subelements of one of following types -
 
-* [FlowRule](Flow-rule)
-* [ExternalFiles](ExternalFiles)
+* _ManagementAgent_
+* [FlowRule](flow-rule)
+* [JoinRule](JoinRule)
+* [ExternalFiles](ExternalFile)
+
 
 ## ManagementAgent element
 This element is a parent element for all flow rules that belongs to a specific Management Agent. There is nothing specific to configure for this element besides the name, which must match the name of the MA in the FIM Synchronization Service Manager that you want to use the flow rules with.
