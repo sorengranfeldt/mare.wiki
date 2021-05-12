@@ -31,8 +31,6 @@ The overall configuration XML document must follow this structure -
 The rules element must be the root element of the configuration file and can only contain subelements of one of following types -
 
 * _ManagementAgent_
-* [FlowRule](flow-rule)
-* [JoinRule](JoinRule)
 * [ExternalFiles](ExternalFiles)
 
 
