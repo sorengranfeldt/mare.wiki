@@ -5,6 +5,7 @@
   *  [FlowRuleCode](FlowRuleCode.md) 
 * [Join Rules](joinrule)
 * [Deprovisioning](Deprovisioning)
+  * [FlowRuleCode](FlowRuleCode.md) 
 * [Conditions](Conditions)
 * [Transforms](Transforms)
 * [Sample rules](sample-rules)
