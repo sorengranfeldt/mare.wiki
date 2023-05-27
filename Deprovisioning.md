@@ -31,5 +31,5 @@ Additionally the element Conditions should be present
 
 Rule type is specified using the 'xsi:type' attribute and can be one of the following -
 * _DeprovisioningRule (this)_
-* [DeprovisioningRuleCode](DeprovisioningRuleCode)
+* [DeprovisioningRuleCode](Deprovisioning Rule Code)
 
