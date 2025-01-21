@@ -8,5 +8,5 @@ This transform can be used convert a boolean value to another true/false value.
 This transform has three parameters -
 
 * _TrueValue_ - The value to return if the source is True.
-* _TrueValue_ - The value to return if the source is False.
+* _FalseValue_ - The value to return if the source is False.
 * _MissingValue_ - The value to return if the source is null or otherwise missing.
