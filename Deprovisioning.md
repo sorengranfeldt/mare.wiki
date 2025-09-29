@@ -1,6 +1,6 @@
 A deprovisioning rule is a description of what, and optionally under what conditions, a connector should be deprovisioned. 
 
-Configuration based deprovisioning rules consists of a list of deprovisioning options, each of which can have different conditions and actions. [conditions|Conditions] are used to determine what objects a specific deprovisioning option is applied to.
+Configuration based deprovisioning rules consists of a list of deprovisioning options, each of which can have different conditions and actions. [Conditions](Conditions) are used to determine what objects a specific deprovisioning option is applied to.
 
 A typical rule might look like this. Deprovisioning rules have the following attributes:
 * _DefaultAction_ (One of Disconnect, ExplicitDisconnnect or Delete): The value is used as a default action if none of the options has conditions which evaluate to true.
@@ -31,5 +31,5 @@ Additionally the element Conditions should be present
 
 Rule type is specified using the 'xsi:type' attribute and can be one of the following -
 * _DeprovisioningRule (this)_
-* [DeprovisioningRuleCode](DeprovisioningRuleCode)
+* [Deprovisioning Rule Code](Deprovisioning-Rule-Code)
 

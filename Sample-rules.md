@@ -1,5 +1,25 @@
 The samples below shows different ways of using the [flow rules](Flow-rule) to construct advanced flow of data between connector space and metaverse objects.
 
+## Extract OU path from DN
+
+This rule strips the first RDN (e.g., `CN=...`) from the DN so you’re left with the OU path (and domain).  
+It correctly handles escaped commas (`\,`) inside CN values.
+
+```xml
+<FlowRule Name="OUFromDN" Direction="Import" xsi:type="FlowRule">
+  <SourceExpression>
+    <Source Name="[DN]" xsi:type="Attribute">
+      <Transforms>
+        <!-- Remove the first RDN (handles escaped commas like \,) -->
+        <Transform xsi:type="RegexReplace" Pattern="^(?:[^,\\]|\\.)*,\s*" Replacement=""/>
+      </Transforms>
+    </Source>
+  </SourceExpression>
+  <!-- Flow result into your chosen MV/CS attribute -->
+  <Target Name="ouPath" ActionOnNullSource="None" />
+</FlowRule>
+```
+
 ## Import whenCreated from Active Directory
 This rule can be used with the AD MA to import the create date (whenCreated) from  Active Directory and convert that specific date to a FIM/MIM usable format
 
