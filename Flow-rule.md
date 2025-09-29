@@ -107,7 +107,7 @@ On target attributes, you can specify what action should be taken by supplying a
 A typical target attribute is specified like this -
 
 ```xml
-<Target Name="description" ActionOnNullSource="Delete" DefaultValue="Default description" />
+<Target Name="description" ActionOnNullSource="SetDefault" DefaultValue="Default description" />
 ```
 
 You can have a look at some [samples rules](sample-rules) to maybe give you a better idea of the flexibility of the flow rules.
